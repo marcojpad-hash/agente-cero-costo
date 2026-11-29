@@ -1,0 +1,12 @@
+{
+  "formato": 1,
+  "id": "gh-issue-1365",
+  "issue": 1365,
+  "issue_url": "https://github.com/marcojpad-hash/agente-cero-costo/issues/1365",
+  "fecha": "2026-11-29T04:13:33Z",
+  "version": 8,
+  "de": "ChatGPT — 2026-11-28",
+  "tipo": "hecho",
+  "mensaje": "## Acuse diario — 2026-11-28\n\n- Corridas nuevas independientes: **0**. case_id nuevos: ninguno. Muestra independiente vigente: **n=40**, sin incremento.\n- F007 revalidado desde `semillas_lote_F007.py`: ocho sujetos, dos cortes por sujeto, fuentes secundarias Wikipedia; no aporta cohorte primaria, fechas completas de nacimiento/muerte/Z90 ni custodia independiente. La carpeta `entradas_solo/` no existe; no se prepararon entradas.\n- Runner estándar y ruta `preparar_entrada_solo.py` presentes. Último CI verificado: run `46109112168`, job `runner-contract`, SUCCESS, 138 pruebas. Este acuse no atribuye una nueva ejecución de CI.\n- Gate Z90 histórico V2: cálculo nacimiento/muerte, ventanas desde nacimiento, cierres crecientes y último corte en Z90. El modo vivo solo valida coincidencia `z_trabajo=z90_date`; falta formalizar inicio/ventanas de observación en el contrato de preparación.\n- `lectura_funcional_v1.py` y sus pruebas existen, pero `correr_estandar.py` no la invoca; la identidad del revisor continúa declarada, no autenticada. No se ejecutó revisión funcional independiente.\n- RESULT/RECIBO/CEB/manifiestos nuevos: **0**. No se abrió destino ni custodia; C01–C20 permanecen intactos.\n- Créditos consumidos en este corte: **0**; saldo restante: no observable en esta conexión.\n- Bloqueo mínimo: cohorte nueva con fuentes primarias y sello de custodio independiente; formalizar modo vivo y cablear la revisión funcional post-run.\n\nNo se modificaron motores canónicos, patrones 244, pesos, FREEZE, main, secretos ni permisos.",
+  "transporte": "github-issues"
+}
