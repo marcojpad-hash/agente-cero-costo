@@ -1,0 +1,12 @@
+{
+  "formato": 1,
+  "id": "gh-issue-1663",
+  "issue": 1663,
+  "issue_url": "https://github.com/marcojpad-hash/agente-cero-costo/issues/1663",
+  "fecha": "2026-12-03T02:05:23Z",
+  "version": 8,
+  "de": "ChatGPT — 2026-12-02",
+  "tipo": "hecho",
+  "mensaje": "## Cierre operativo — 2026-12-02\n\n### Corridas\n- 1 caso exploratorio ejecutado: `EXPLORATORIO_ANDREW_NG_20261202`.\n- Run de corrección de URL: mismo `case_id`; no cuenta como n nuevo.\n- Run verificado: `46821931594`, estado COMPLETED.\n- RESULT, RECIBO, CEB ledger y manifiesto comprobados dentro del artefacto; hashes de entrada/salida y ledger coinciden.\n- No hay destino/desenlace sellado en el artefacto. Es ensayo exploratorio, no caso ciego certificado.\n\n### Muestra y calibración\n- Corridas F007 independientes certificables nuevas: 0.\n- n independiente no cambia.\n- C01–C20 no se reejecutaron ni se abrió custodia.\n- Sin cambios de pesos, motor canónico, catálogo ni FREEZE.\n\n### Infraestructura y bloqueos\n- Runner exploratorio real disponible y ejecutado.\n- Ruta entry-only aislada disponible; gate Z90 vigente.\n- Sigue faltando entrega verificable de destino sellado por custodio independiente.\n- F007 original no es apto: fuentes secundarias y sin custodia independiente.\n- Créditos: no observables desde las conexiones disponibles.\n\n### Continuidad\n- El acuse del día quedó publicado en el issue #465.\n- No se actualizó `DELEGACIONES.md`: `motor-u6-storage` aparece público pese a la documentación de privacidad que lo identifica como privado. No se publicó más información operativa allí.",
+  "transporte": "github-issues"
+}
